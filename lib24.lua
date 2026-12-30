@@ -3102,7 +3102,7 @@ function TabMethods:AddSection(opts)
     new("TextLabel", {
         BackgroundTransparency = 1, Position = UDim2.new(0, textX, 0, 0),
         Size = UDim2.new(1, -textX, 1, 0), Font = FONT_MED, TextSize = T(13),
-        TextColor3 = Theme.Text, TextXAlignment = Enum.TextXAlignment.Left,
+        TextColor3 = Theme.Hint, TextXAlignment = Enum.TextXAlignment.Left,
         TextTruncate = Enum.TextTruncate.AtEnd, Text = opts.Name or "Section", ZIndex = 7,
     }, headerRow)
 
@@ -3210,7 +3210,7 @@ function InterfaceManager:BuildInterfaceSection(tab)
     check("Info Bar", "ui_infobar", true, function(v) Library:SetInfoBar(v) end)
     check("Keybinds List", "ui_keybinds", true, function(v) Library:SetKeybindList(v) end)
     check("Notifications", "ui_notifications", true, function(v) Library:SetNotifications(v) end)
-    check("Hide Info", "ui_hideinfo", false, function(v) window:SetHideInfo(v) end)
+    check("Hide Info", "ui_hideinfo", true, function(v) window:SetHideInfo(v) end)
 end
 
 function ThemeManager:BuildThemeSection(tab)
